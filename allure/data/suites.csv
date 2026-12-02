@@ -1,4 +1,4 @@
 "Status","Start Time","Stop Time","Duration in ms","Parent Suite","Suite","Sub Suite","Test Class","Test Method","Name","Description"
-"passed","Tue Dec 01 12:49:36 UTC 2026","Tue Dec 01 12:49:36 UTC 2026","115","Surefire suite","Surefire test","ApiTest","ApiTest","getAllTasks","getAllTasks",""
-"passed","Tue Dec 01 12:49:35 UTC 2026","Tue Dec 01 12:49:36 UTC 2026","792","Surefire suite","Surefire test","ApiTest","ApiTest","createTask","createTask",""
-"passed","Tue Dec 01 12:49:36 UTC 2026","Tue Dec 01 12:49:36 UTC 2026","42","Surefire suite","Surefire test","ApiTest","ApiTest","updateTask","updateTask",""
+"passed","Wed Dec 02 18:59:30 UTC 2026","Wed Dec 02 18:59:30 UTC 2026","149","Surefire suite","Surefire test","ApiTest","ApiTest","getAllTasks","getAllTasks",""
+"passed","Wed Dec 02 18:59:29 UTC 2026","Wed Dec 02 18:59:30 UTC 2026","987","Surefire suite","Surefire test","ApiTest","ApiTest","createTask","createTask",""
+"passed","Wed Dec 02 18:59:30 UTC 2026","Wed Dec 02 18:59:30 UTC 2026","46","Surefire suite","Surefire test","ApiTest","ApiTest","updateTask","updateTask",""
